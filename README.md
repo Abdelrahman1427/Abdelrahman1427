@@ -1,7 +1,3 @@
-<img src="assets/_probe.svg" alt="probe" width="480">
-
-<img src="assets/_w2.svg" alt="copy" width="480">
-
 <p><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/workstation-still.svg">
   <source media="(max-width: 800px)" srcset="assets/workstation-small.svg">
