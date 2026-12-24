@@ -4,6 +4,8 @@
 </picture>
 
 <img src="assets/_animtest.svg" alt="anim test" width="300">
+
+<img src="assets/_animtest2.svg" alt="anim test 2" width="300">
 </p>
 
 I build payment and backend systems. Three years, mostly Java and C#.
