@@ -10,7 +10,6 @@
 .pulse{animation:pulse 3.4s ease-in-out infinite}
 .rise{animation:rise 3.2s linear infinite}
 .slide{animation:slide 9s linear infinite}
-@media (prefers-reduced-motion: reduce){.anim{animation:none!important}}
 </style>
 <rect width="240" height="72" fill="#0c1424"/>
 <g fill="#0d1728">

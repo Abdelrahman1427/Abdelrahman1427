@@ -1,4 +1,5 @@
 <p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/workstation-still.svg">
   <source media="(max-width: 800px)" srcset="assets/workstation-small.svg">
   <img src="assets/workstation.svg" width="100%" alt="Pixel-art desk at night: a monitor with three lines of code and a blinking cursor, a keyboard, a mug, and a name plate reading Abdelrahman Mohamed.">
 </picture></p>
@@ -10,6 +11,7 @@ I care about the part of a payment that nobody demos: what happens when the prov
 ### What I have built
 
 <p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ledger-still.svg">
   <source media="(max-width: 800px)" srcset="assets/ledger-small.svg">
   <img src="assets/ledger.svg" width="100%" alt="Pixel-art ledger: rows of payment entries moving through a settlement window, one arriving and stamped with a green tick.">
 </picture></p>
@@ -29,6 +31,7 @@ Before that, at Summit Technology Solutions I built APIs and Angular screens for
 ### What I work with
 
 <p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/toolwall-still.svg">
   <source media="(max-width: 800px)" srcset="assets/toolwall-small.svg">
   <img src="assets/toolwall.svg" width="100%" alt="Pixel-art pegboard of tool tiles labelled C#, Java, Angular, SQL, PostgreSQL, Vert.x, Kafka, Docker, Azure and JavaScript.">
 </picture></p>
@@ -47,6 +50,7 @@ Before that, at Summit Technology Solutions I built APIs and Angular screens for
 ### Now
 
 <p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/quiet-still.svg">
   <source media="(max-width: 800px)" srcset="assets/quiet-small.svg">
   <img src="assets/quiet.svg" width="100%" alt="Pixel-art room at night: a window onto a city skyline with a moon, a desk lamp, a cup of tea and a chair.">
 </picture></p>
