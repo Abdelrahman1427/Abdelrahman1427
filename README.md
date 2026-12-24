@@ -29,6 +29,6 @@ Before that, at Summit Technology Solutions I built APIs and Angular screens for
 
 ### Now
 
-Pre-master's in Computers and Artificial Intelligence at Fayoum University, and a paper on cybersecurity awareness among university students is under review at the Journal of Information Security and Applications. Open to backend and full-stack roles in Egypt, the Gulf, Europe, or remote.
+Pre-master's in Computers and Artificial Intelligence at Fayoum University. In December 2026 I submitted "From Design to Enforcement: An Empirical Assessment of Authorization and Tenant Isolation in a Multi-Tenant Web Application" to the Journal of Information Security and Applications, an empirical security assessment of a multi-tenant ASP.NET Core platform. Open to backend and full-stack roles in Egypt, the Gulf, Europe, or remote.
 
 [LinkedIn](https://linkedin.com/in/abdelrahman2046) · [abdelrahman.m.abdalla@outlook.com](mailto:abdelrahman.m.abdalla@outlook.com)
