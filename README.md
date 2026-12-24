@@ -1,6 +1,6 @@
 <p><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/workstation-still.svg">
-  <img src="assets/workstation.svg" width="100%" alt="Pixel-art night office: a pass card, a window with a moon over a skyline, a bookshelf, and a man at a desk with a monitor of code.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/office-still.svg">
+  <img src="assets/office.svg" width="100%" alt="Pixel-art night office: a pass card, a window with a moon over a skyline, a bookshelf, and a man at a desk with a monitor of code.">
 </picture></p>
 
 I build payment and backend systems. Three years, mostly Java and C#.
@@ -10,8 +10,8 @@ I care about the part of a payment that nobody demos: what happens when the prov
 ### What I have built
 
 <p><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ledger-still.svg">
-  <img src="assets/ledger.svg" width="100%" alt="Pixel-art payment desk: a framed flow of provider, webhook and ledger, a card terminal, a receipt, an open ledger and a man with a clipboard.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/settlement-still.svg">
+  <img src="assets/settlement.svg" width="100%" alt="Pixel-art payment desk: a framed flow of provider, webhook and ledger, a card terminal, a receipt, an open ledger and a man with a clipboard.">
 </picture></p>
 
 At Madfooatcom I work on BMS, the biller management side of a payments platform built for the Central Bank of Morocco: billers, services, corridors and their fees, REST APIs on Vert.x, SQL Server. I also worked on the CyberSource integration, which is Visa's payment gateway.
@@ -29,8 +29,8 @@ Before that, at Summit Technology Solutions I built APIs and Angular screens for
 ### What I work with
 
 <p><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/toolwall-still.svg">
-  <img src="assets/toolwall.svg" width="100%" alt="Pixel-art pegboard hung with labelled tiles: TypeScript, PostgreSQL, SQL Server, ASP.NET Core, Angular, CyberSource, Vert.x, EF Core, Node.js, Java, webhooks, JWT, Azure, Docker, idempotency, Git and Jira.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/tools-still.svg">
+  <img src="assets/tools.svg" width="100%" alt="Pixel-art pegboard hung with labelled tiles: TypeScript, PostgreSQL, SQL Server, ASP.NET Core, Angular, CyberSource, Vert.x, EF Core, Node.js, Java, webhooks, JWT, Azure, Docker, idempotency, Git and Jira.">
 </picture></p>
 
 <details>
@@ -47,8 +47,8 @@ Before that, at Summit Technology Solutions I built APIs and Angular screens for
 ### Now
 
 <p><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/quiet-still.svg">
-  <img src="assets/quiet.svg" width="100%" alt="Pixel-art room at dusk: an arched window onto a sunset skyline, a lit desk lamp, an open book, a glass of tea and a cat asleep on the rug.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/evening-still.svg">
+  <img src="assets/evening.svg" width="100%" alt="Pixel-art room at dusk: an arched window onto a sunset skyline, a lit desk lamp, an open book, a glass of tea and a cat asleep on the rug.">
 </picture></p>
 
 Pre-master's in Computers and Artificial Intelligence at Fayoum University. In December 2026 I submitted "From Design to Enforcement: An Empirical Assessment of Authorization and Tenant Isolation in a Multi-Tenant Web Application" to the Journal of Information Security and Applications, an empirical security assessment of a multi-tenant ASP.NET Core platform.
