@@ -1,12 +1,7 @@
 <p><picture>
   <source media="(max-width: 800px)" srcset="assets/workstation-small.svg">
   <img src="assets/workstation.svg" width="100%" alt="Pixel-art desk at night: a monitor with three lines of code and a blinking cursor, a keyboard, a mug, and a name plate reading Abdelrahman Mohamed.">
-</picture>
-
-<img src="assets/_animtest.svg" alt="anim test" width="300">
-
-<img src="assets/_animtest2.svg" alt="anim test 2" width="300">
-</p>
+</picture></p>
 
 I build payment and backend systems. Three years, mostly Java and C#.
 
